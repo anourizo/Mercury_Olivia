@@ -1,0 +1,53 @@
+# Build files
+*.o
+*.so
+*.a
+*.mod
+*.exe
+*.x
+*.out
+
+# CUDA / compiled binaries
+*.cu.o
+*.ptx
+*.cubin
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor files
+.vscode/
+.idea/
+*~
+*.swp
+
+# Logs
+*.log
+slurm-*.out
+
+# Large simulation / output data
+output/
+outputs/
+snapshots/
+snapshot*/
+*.h5
+*.hdf5
+*.dat
+*.bin
+
+# Temporary folders
+tmp/
+temp/
+
+# Compiled Mercury/gevolution executable
+Mer-GPU_version/gevolution
+
+# Compiled LATfield2 test executables
+LATfield2/benchmarks_tests/wave_test_cpu
+LATfield2/benchmarks_tests/wave_test_back_cpu
+
+# Compiled hi_class executable and build directory
+hiclass_new/class
+hiclass_new/build/
